@@ -1,4 +1,4 @@
-## YOLOV8：You Only Look Once目标检测模型在pytorch当中的实现
+## YOLOV8：copy from bubbliiiing
 ---
 
 ## 目录
@@ -179,3 +179,4 @@ img/street.jpg
 
 ## Reference
 https://github.com/ultralytics/ultralytics
+
